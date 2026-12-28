@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="392" viewBox="0 0 700 196" role="img" aria-labelledby="title desc">
 <title id="title">Top Languages by Commit</title>
-<desc id="desc">Public repository commit shares: TypeScript 78.7%, JavaScript 14.7%, Rust 3.7%, Go 1.7%, Python 1.2%.</desc>
+<desc id="desc">Public repository commit shares: TypeScript 78.5%, JavaScript 14.9%, Rust 3.7%, Go 1.7%, Python 1.2%.</desc>
 <style>text{font-family:"Segoe UI",Ubuntu,Arial,sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}</style>
 <rect x=".5" y=".5" width="699" height="195" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="24" y="29" fill="#e6edf3" font-size="16" font-weight="600">Top Languages</text>
@@ -8,35 +8,35 @@
 <text x="190" y="28" fill="#8b949e" font-size="10.8" font-weight="500" text-anchor="middle">by commit</text>
 <text x="676" y="28" class="mono" fill="#8b949e" font-size="11.2" text-anchor="end">public repos</text>
 <path d="M24 42H676" stroke="#21262d"/>
-<g data-lang="TypeScript" data-sweep="4.943388">
+<g data-lang="TypeScript" data-sweep="4.931302">
       <circle cx="29" cy="58" r="3.8" fill="#3b82f6"/>
       <text x="40" y="62" fill="#e6edf3" font-size="12.8" font-weight="600">TypeScript</text>
-      <text x="438" y="62" fill="#8b949e" font-size="12.2" font-weight="600" text-anchor="end">78.7%</text>
+      <text x="438" y="62" fill="#8b949e" font-size="12.2" font-weight="600" text-anchor="end">78.5%</text>
       <rect x="24" y="68.5" width="414" height="5.5" rx="2.75" fill="#161b22"/>
-      <rect x="24" y="68.5" width="325.7" height="5.5" rx="2.75" fill="#3b82f6"/>
+      <rect x="24" y="68.5" width="324.9" height="5.5" rx="2.75" fill="#3b82f6"/>
     </g>
-<g data-lang="JavaScript" data-sweep="0.923998">
+<g data-lang="JavaScript" data-sweep="0.937101">
       <circle cx="29" cy="85" r="3.8" fill="#facc15"/>
       <text x="40" y="89" fill="#e6edf3" font-size="12.8" font-weight="600">JavaScript</text>
-      <text x="438" y="89" fill="#8b949e" font-size="12.2" font-weight="600" text-anchor="end">14.7%</text>
+      <text x="438" y="89" fill="#8b949e" font-size="12.2" font-weight="600" text-anchor="end">14.9%</text>
       <rect x="24" y="95.5" width="414" height="5.5" rx="2.75" fill="#161b22"/>
-      <rect x="24" y="95.5" width="60.9" height="5.5" rx="2.75" fill="#facc15"/>
+      <rect x="24" y="95.5" width="61.7" height="5.5" rx="2.75" fill="#facc15"/>
     </g>
-<g data-lang="Rust" data-sweep="0.230999">
+<g data-lang="Rust" data-sweep="0.230435">
       <circle cx="29" cy="112" r="3.8" fill="#fb923c"/>
       <text x="40" y="116" fill="#e6edf3" font-size="12.8" font-weight="600">Rust</text>
       <text x="438" y="116" fill="#8b949e" font-size="12.2" font-weight="600" text-anchor="end">3.7%</text>
       <rect x="24" y="122.5" width="414" height="5.5" rx="2.75" fill="#161b22"/>
       <rect x="24" y="122.5" width="15.2" height="5.5" rx="2.75" fill="#fb923c"/>
     </g>
-<g data-lang="Go" data-sweep="0.107800">
+<g data-lang="Go" data-sweep="0.107536">
       <circle cx="29" cy="139" r="3.8" fill="#22d3ee"/>
       <text x="40" y="143" fill="#e6edf3" font-size="12.8" font-weight="600">Go</text>
       <text x="438" y="143" fill="#8b949e" font-size="12.2" font-weight="600" text-anchor="end">1.7%</text>
       <rect x="24" y="149.5" width="414" height="5.5" rx="2.75" fill="#161b22"/>
       <rect x="24" y="149.5" width="7.1" height="5.5" rx="2.75" fill="#22d3ee"/>
     </g>
-<g data-lang="Python" data-sweep="0.077000">
+<g data-lang="Python" data-sweep="0.076812">
       <circle cx="29" cy="166" r="3.8" fill="#34d399"/>
       <text x="40" y="170" fill="#e6edf3" font-size="12.8" font-weight="600">Python</text>
       <text x="438" y="170" fill="#8b949e" font-size="12.2" font-weight="600" text-anchor="end">1.2%</text>
@@ -45,8 +45,8 @@
     </g>
 <path d="M466 56V178" stroke="#21262d"/>
 <g transform="translate(572,119)">
-  <g class="arc"><path d="M0,-58A58,58,0,1,1,-56.4594,-13.2791L-36.0172,-8.4712A37,37,0,1,0,0,-37Z" fill="#3b82f6" stroke="#0d1117" stroke-width="2.2"/></g><g class="arc"><path d="M-56.4594,-13.2791A58,58,0,0,1,-23.4274,-53.058L-14.9451,-33.8474A37,37,0,0,0,-36.0172,-8.4712Z" fill="#facc15" stroke="#0d1117" stroke-width="2.2"/></g><g class="arc"><path d="M-23.4274,-53.058A58,58,0,0,1,-10.6575,-57.0124L-6.7987,-36.37A37,37,0,0,0,-14.9451,-33.8474Z" fill="#fb923c" stroke="#0d1117" stroke-width="2.2"/></g><g class="arc"><path d="M-10.6575,-57.0124A58,58,0,0,1,-4.4616,-57.8281L-2.8462,-36.8904A37,37,0,0,0,-6.7987,-36.37Z" fill="#22d3ee" stroke="#0d1117" stroke-width="2.2"/></g><g class="arc"><path d="M-4.4616,-57.8281A58,58,0,0,1,0,-58L0,-37A37,37,0,0,0,-2.8462,-36.8904Z" fill="#34d399" stroke="#0d1117" stroke-width="2.2"/></g>
-  <text y="2" fill="#e6edf3" font-size="18.5" font-weight="700" text-anchor="middle">78.7%</text>
+  <g class="arc"><path d="M0,-58A58,58,0,1,1,-56.6158,-12.5958L-36.117,-8.0352A37,37,0,1,0,0,-37Z" fill="#3b82f6" stroke="#0d1117" stroke-width="2.2"/></g><g class="arc"><path d="M-56.6158,-12.5958A58,58,0,0,1,-23.3735,-53.0818L-14.9107,-33.8625A37,37,0,0,0,-36.117,-8.0352Z" fill="#facc15" stroke="#0d1117" stroke-width="2.2"/></g><g class="arc"><path d="M-23.3735,-53.0818A58,58,0,0,1,-10.6317,-57.0172L-6.7823,-36.3731A37,37,0,0,0,-14.9107,-33.8625Z" fill="#fb923c" stroke="#0d1117" stroke-width="2.2"/></g><g class="arc"><path d="M-10.6317,-57.0172A58,58,0,0,1,-4.4507,-57.829L-2.8392,-36.8909A37,37,0,0,0,-6.7823,-36.3731Z" fill="#22d3ee" stroke="#0d1117" stroke-width="2.2"/></g><g class="arc"><path d="M-4.4507,-57.829A58,58,0,0,1,0,-58L0,-37A37,37,0,0,0,-2.8392,-36.8909Z" fill="#34d399" stroke="#0d1117" stroke-width="2.2"/></g>
+  <text y="2" fill="#e6edf3" font-size="18.5" font-weight="700" text-anchor="middle">78.5%</text>
   <text y="18" class="mono" fill="#8b949e" font-size="10" font-weight="600" text-anchor="middle">TypeScript</text>
 </g>
 </svg>
