@@ -11,6 +11,7 @@ on:
       - "README.md"
       - ".github/workflows/profile-summary-cards.yml"
       - "scripts/add-language-percentages.mjs"
+      - "scripts/update-stack-breakdown.mjs"
 
 permissions:
   contents: write
@@ -34,7 +35,7 @@ jobs:
           curl -fsSL "https://github.com/${{ github.repository_owner }}.png?size=240" -o /tmp/avatar.png
           convert /tmp/avatar.png -resize 180x180^ -gravity center -extent 180x180 \
             \( +clone -threshold -1 -negate -fill white -draw "circle 90,90 90,0" \) \
-            -alpha off -compose CopyOpacity -composite assets/avatar.png
+            -alpha off -compose CopyOpacity -composite -strip assets/avatar.png
 
       - name: Generate language card
         uses: vn7n24fzkq/github-profile-summary-cards@release
@@ -54,7 +55,13 @@ jobs:
           # 保留 github_dark 输出目录以避免 README 路径变更，但将所有统计卡统一为
           # Codex Token Activity 的蓝白视觉：白底、GitHub 浅灰边框、深色标题/正文和蓝色图表。
           # Action 每天都会重新生成 SVG，因此改色必须放在生成步骤之后。
-          find profile-summary-card-output/github_dark -name '*.svg' -print0 | while IFS= read -r -d '' f; do
+          for f in \
+            profile-summary-card-output/github_dark/0-profile-details.svg \
+            profile-summary-card-output/github_dark/1-repos-per-language.svg \
+            profile-summary-card-output/github_dark/2-most-commit-language.svg \
+            profile-summary-card-output/github_dark/3-stats.svg \
+            profile-summary-card-output/github_dark/4-productive-time.svg; do
+            [ -f "$f" ] || continue
             sed -i \
               -e 's/#0d1117/#ffffff/gI' \
               -e 's/#2e343b/#d0d7de/gI' \
@@ -72,15 +79,21 @@ jobs:
               "$f"
           done
 
-      - name: Add language percentages
+      - name: Style language cards and add percentages
         run: node scripts/add-language-percentages.mjs
+
+      - name: Update framework/stack breakdown cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+        run: node scripts/update-stack-breakdown.mjs
 
       - name: Commit generated assets
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/avatar.png profile-summary-card-output/
+          git add assets/avatar.png assets/stack-breakdown*.svg profile-summary-card-output/
           if git diff --cached --quiet; then
             echo "No profile asset changes"
             exit 0

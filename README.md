@@ -1,71 +1,51 @@
-<div align="center">
+# 👋 Hi, I'm Dawn
 
-<img src="./assets/avatar.png" width="112" height="112" alt="Dawn" />
+<img align="right" width="128" src="./assets/avatar-badge.png" alt="Dawn's avatar" />
 
-# Hi, I'm Dawn 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=650&pause=100&color=58A6FF&width=430&height=100&multiline=true&repeat=false&lines=Full-stack+developer+building+web+products;Exploring+LLMs+and+AI+agents;Learning+about+MCP+and+AI+integrations;Interested+in+AI-assisted+development" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=650&pause=100&color=4A7BB7&width=430&height=100&multiline=true&repeat=false&lines=Full-stack+developer+building+web+products;Exploring+LLMs+and+AI+agents;Learning+about+MCP+and+AI+integrations;Interested+in+AI-assisted+development" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=650&pause=100&color=4A7BB7&width=430&height=100&multiline=true&repeat=false&lines=Full-stack+developer+building+web+products;Exploring+LLMs+and+AI+agents;Learning+about+MCP+and+AI+integrations;Interested+in+AI-assisted+development" alt="Full-stack developer building web products. Exploring LLMs and AI agents. Learning about MCP and AI integrations. Interested in AI-assisted development." />
+</picture>
 
-<a href="https://github.com/dawNotPoi">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=%3E+Full-Stack+%26+Developer+Tooling;%3E+AI+Coding+Agents+%26+Agent+Infrastructure;%3E+Open+Source+%26+Reliable+Engineering" alt="Typing SVG" />
-</a>
+<p>
+  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white&labelColor=282c34" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/-React-087EA4?style=flat&logo=react&logoColor=61DAFB&labelColor=282c34" alt="React" />
+  <img src="https://img.shields.io/badge/-Vue-41B883?style=flat&logo=vuedotjs&logoColor=4FC08D&labelColor=282c34" alt="Vue" />
+  <img src="https://img.shields.io/badge/-Node.js-3C873A?style=flat&logo=nodedotjs&logoColor=5FA04E&labelColor=282c34" alt="Node.js" />
+  <img src="https://img.shields.io/badge/-Electron-47848F?style=flat&logo=electron&logoColor=9FEAF9&labelColor=282c34" alt="Electron" />
+  <img src="https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=47A248&labelColor=282c34" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white&labelColor=282c34" alt="Docker" />
+</p>
 
-Building **developer tools, AI coding workflows and agent infrastructure**.
+## Projects
 
-Working mainly with **TypeScript / React / Node.js**, while contributing to open-source projects around **MCP, ACP, coding agents, runtime reliability, Rust and Go systems**.
+### <a href="https://github.com/dawNotPoi/Nubbi"><img src="./assets/projects/nubbi.svg" width="24" align="center" alt="" /> Nubbi</a>
 
-<br />
+Full-stack knowledge workspace combining hierarchical rich-text notes, chunked & resumable file storage, and real-time meetings over Socket.IO and WebRTC. Ships a permission-scoped MCP server (`stdio` and Streamable HTTP via `/mcp-api`) so coding agents can search all notes while writing or editing only agent-created drafts in a private inbox.
 
-<img src="https://img.shields.io/badge/TypeScript-1F2328?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-1F2328?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Node.js-1F2328?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
-<br />
-<img src="https://img.shields.io/badge/Rust-1F2328?style=flat-square&logo=rust&logoColor=FFFFFF" alt="Rust" />
-<img src="https://img.shields.io/badge/Go-1F2328?style=flat-square&logo=go&logoColor=00ADD8" alt="Go" />
+[Live ↗](https://nubbi.dawnpoi.site/) &nbsp;·&nbsp; [Local setup](https://github.com/dawNotPoi/Nubbi#local-development) &nbsp;·&nbsp; [MCP docs](https://github.com/dawNotPoi/Nubbi/blob/master/mcp/README.md) &nbsp;·&nbsp; <sub>React · TypeScript · Node.js · MongoDB · Socket.IO · Docker</sub>
 
-<br /><br />
+### <a href="https://github.com/dawNotPoi/PeekPal"><img src="./assets/projects/peekpal.png" width="24" align="center" alt="" /> PeekPal</a>
 
-<img src="https://img.shields.io/badge/MCP-1F2328?style=flat-square&logoColor=white&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjE5IDE3IDE1NSAxNzMiPjxwYXRoIGQ9Ik0yNSA5Ny44NTI4TDkyLjg4MjIgMjkuOTcwNkMxMDIuMjU1IDIwLjU5OCAxMTcuNDUxIDIwLjU5OCAxMjYuODIzIDI5Ljk3MDZWMjkuOTcwNkMxMzYuMTk2IDM5LjM0MzEgMTM2LjE5NiA1NC41MzkxIDEyNi44MjMgNjMuOTExN0w3NS41NTgxIDExNS4xNzciIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg%3D%3D" alt="MCP" />
-<img src="https://img.shields.io/badge/ACP-1F2328?style=flat-square&logoColor=white&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgNjEiPjxwYXRoIGZpbGw9IiNmZmYiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEzMC43NSAwYzUuNDI4IDAgMTAuMjk3IDIuODEgMTMuMDExIDcuNTEybDE0LjIxNCAyNC42MTgtLjAxMy0uMDA2YzIuNTk5IDQuNTA0IDIuNzA3IDkuOTMzLjI4IDE0LjUxNC0yLjYxOCA0Ljk0NC03Ljg2MiA4LjAxNC0xMy42NzkgOC4wMTRoLTMxLjgxMWMtLjQ1MiAwLS44NzMtLjI0Mi0uNjM2YTEuMjY4IDEuMjY4IDAgMCAxIDAtMS4yNzVsMy45MTktNi43OGMuMjIzLS4zOTQuNjUtLjYzNiAxLjEwMi0uNjM2aDI4LjI4OGE1LjYyMiA1LjYyMiAwIDAgMCA0LjkyNS0yLjg0OCA1LjYxNSA1LjYxNSAwIDAgMCAwLTUuNjlMMTM1LjY2OSAxMi4xN2E1LjYyMSA1LjYyMSAwIDAgMC00LjkyNS0yLjg0OCA1LjYyMSA1LjYyMSAwIDAgMC00LjkyNSAyLjg0OGwtMTQuMjE0IDI0LjYxOGE2LjI2OSA2LjI2OSAwIDAgMC0uMzE5LjY0NGMtLjAxOS4wNS0uMDQ0LjA5Ni0uMDY5LjE0bC05LjQ5MyAxNi40NDUtLjgyMyAxLjMxMi0yLjUyOSA0LjM5YTEuMjcgMS4yNyAwIDAgMS0xLjEwMy42MzZoLTcuODNjLS40NTIgMC0uODczLS4yNDEtMS4xMDItLjYzNi0uMjMtLjM5NS0uMjMtLjg4IDAtMS4yNzVsMi4xODgtMy43OUg2Ni44MDNjLTMuMzIgMC02LjQ1NC0xLjEyMi04LjgxOC0zLjE2OGExNy4xNDEgMTcuMTQxIDAgMCAxLTMuMzk0LTMuOTYgMS4yNjEgMS4yNjEgMCAwIDEtLjA5MS0uMTM2TDM0LjIgMTIuMTg5YTUuNjIyIDUuNjIyIDAgMCAwLTQuOTI1LTIuODUgNS42MjEgNS42MjEgMCAwIDAtNC45MjQgMi44NUwxMC4xMzcgMzYuODA2YTUuNjE1IDUuNjE1IDAgMCAwIDAgNS42OSA1LjYzIDUuNjMgMCAwIDAgNC45MjUgMi44NGgyOS44NjJhMS4yNzYgMS4yNzYgMCAwIDEgMS4xMDIgMS45MTJsLTMuOTEyIDYuNzc4YTEuMjcgMS4yNyAwIDAgMS0xLjEwMi42MzhIMTQuNDk1Yy0zLjMyIDAtNi40NTQtMS4xMjgtOC44MTctMy42NjItNS45MDYtNS4xMDMtNy4zNi0xMi44ODMtMy42Mi0xOS4zNjJMMTYuMjY3IDcuNTA1QzE4Ljg3MiAzIDIzLjUxNy4xOTggMjguNjk3LjAwNyAyOC44OCAwIDI5LjA1MiAwIDI5LjIzIDBjNS4zNzggMCAxMC40NSAzLjAwNyAxMy4yNDYgNy44NWwxMi45ODYgMjIuMzczTDY4LjU4IDcuNTA2QzcxLjE4NiAzIDc1LjgzLjE5OCA4MS4wMS4wMDYgODEuMTk2IDAgODEuMzY5IDAgODEuNTQ3IDBjNC40NTMgMCA4LjcxIDIuMDQgMTEuNjcyIDUuNTg4LjMzNy40MDguMzg4Ljk4MS4xMjcgMS40NDZsLTMuNzY1IDYuNmExLjI2OCAxLjI2OCAwIDAgMS0yLjIwNS4wMDdsLS44NDctMS40NjVhNS42MjMgNS42MjMgMCAwIDAtNC45MjYtMi44NDkgNS42MjIgNS42MjIgMCAwIDAtNC45MjQgMi44NDlMNjIuNDY0IDM2Ljc5NGE1LjYxNCA1LjYxNCAwIDAgMCAwIDUuNjkgNS42MjggNS42MjggMCAwIDAgNC45MjUgMi44NDFIOTUuOTFMMTE3Ljc2IDcuNDg2QzEyMC40NzQgMi44MDQgMTI1LjMzNSAwIDEzMC43NSAwWiIvPjwvc3ZnPg%3D%3D" alt="ACP" />
-<img src="https://img.shields.io/badge/Codex-1F2328?style=flat-square&logo=openai&logoColor=FFFFFF" alt="Codex" />
-<br />
-<img src="https://img.shields.io/badge/Pi-1F2328?style=flat-square&logoColor=white&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNNC41IDguMmgxNSIvPjxwYXRoIGQ9Ik05LjYgOC4ydjExLjMiLz48cGF0aCBkPSJNMTUuNCA4LjJ2Ny42YzAgMiAxLjIgMy4zIDMuMSAzLjYiLz48L3N2Zz4%3D" alt="Pi" />
-<img src="https://img.shields.io/badge/DeepSeek-1F2328?style=flat-square&logo=deepseek&logoColor=4D6BFE" alt="DeepSeek" />
+Desktop floating overlay browser built for game walkthroughs and video tutorials — supports always-on-top pinning, system tray residency, quick bookmarks, and global hotkeys (including mouse side buttons) to control video playback and page scrolling without leaving full-screen apps.
 
-</div>
+<sub>Electron · Vue · TypeScript · Vite</sub>
 
----
+### <a href="https://github.com/dawNotPoi/skills"><img src="./assets/projects/skills.svg" width="24" align="center" alt="" /> skills</a>
 
-## Featured Work
+Modular Agent Skills library (`AGENTS.md` → `SKILL.md`) for Codex and Claude Code, organizing reusable workflows for spec-driven development, UI review, and evidence-driven technical writing so agents load only what each task needs.
 
-### <img src="./assets/projects/nubbi.svg" width="36" alt="Nubbi" /> [Nubbi](https://github.com/dawNotPoi/Nubbi)
-
-Full-stack knowledge workspace with rich-text notes, file storage, real-time collaboration and an MCP server.
-
-<img src="https://img.shields.io/badge/React-1F2328?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/MCP-1F2328?style=flat-square" alt="MCP" />
-
-<br />
-
-### <img src="./assets/projects/codeg.svg" width="36" alt="Codeg" /> [Codeg](https://github.com/xintaofei/codeg)
-
-Open-source coding-agent workspace and orchestration layer.
-
-<sub>MCP discovery · ACP sessions · tool-call normalization</sub>
-
-<img src="https://img.shields.io/badge/Rust-1F2328?style=flat-square&logo=rust&logoColor=FFFFFF" alt="Rust" />
-<img src="https://img.shields.io/badge/MCP-1F2328?style=flat-square" alt="MCP" />
-
----
+<sub>Markdown · JavaScript · Codex &amp; Claude Code</sub>
 
 ## Activity
 
-<p align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="80%" alt="GitHub profile overview" />
+<p>
+  <picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/stack-breakdown-mobile-dark.svg" /><source media="(prefers-color-scheme: light) and (max-width: 767px)" srcset="./assets/stack-breakdown-mobile.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-breakdown-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/stack-breakdown.svg" /><img src="./assets/stack-breakdown.svg" width="100%" alt="Tech stack breakdown by source bytes across public repositories: React, Node.js, Rust, Electron, JavaScript, Vue, and Other" /></picture>
 </p>
 
-<p align="center">
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="47%" alt="Top languages by commit" />
-  &nbsp;&nbsp;
-  <a href="https://raw.githubusercontent.com/dawNotPoi/dawNotPoi/main/assets/codex-token-activity.svg" target="_blank" title="Open full-size Codex token activity">
-    <img src="./assets/codex-token-activity.svg" width="32%" alt="Daily Codex token activity over the last 60 days" />
-  </a>
+<p>
+  <picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/t3-compact-mobile-dark.svg" /><source media="(prefers-color-scheme: light) and (max-width: 767px)" srcset="./assets/t3-compact-mobile.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/t3-compact-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/t3-compact.svg" /><img src="./assets/t3-compact.svg" width="100%" alt="Local T3 Code V2 last 30 days activity: completed runs and total metered tokens" /></picture>
 </p>
+
+<sub>Tech stack counts source bytes across own public repos (<a href="./scripts/update-stack-breakdown.mjs">rules</a>) · T3 Code reflects metered local V2 runs (<a href="./scripts/update-codex-token-activity.mjs">method</a>).</sub>

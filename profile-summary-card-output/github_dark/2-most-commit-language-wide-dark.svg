@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="392" viewBox="0 0 700 196" role="img" aria-labelledby="title desc">
+<title id="title">Top Languages by Commit</title>
+<desc id="desc">Public repository commit shares: TypeScript 79.1%, JavaScript 14.3%, Rust 3.7%, Go 1.7%, Python 1.2%.</desc>
+<style>text{font-family:"Segoe UI",Ubuntu,Arial,sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}</style>
+<rect x=".5" y=".5" width="699" height="195" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="29" fill="#e6edf3" font-size="16" font-weight="600">Top Languages</text>
+<rect x="148" y="15" width="84" height="19" rx="9.5" fill="#161b22" stroke="#30363d"/>
+<text x="190" y="28" fill="#8b949e" font-size="10.8" font-weight="500" text-anchor="middle">by commit</text>
+<text x="676" y="28" class="mono" fill="#8b949e" font-size="11.2" text-anchor="end">public repos</text>
+<path d="M24 42H676" stroke="#21262d"/>
+<g data-lang="TypeScript" data-sweep="4.967740">
+      <circle cx="29" cy="58" r="3.8" fill="#3b82f6"/>
+      <text x="40" y="62" fill="#e6edf3" font-size="12.8" font-weight="600">TypeScript</text>
+      <text x="438" y="62" fill="#8b949e" font-size="12.2" font-weight="600" text-anchor="end">79.1%</text>
+      <rect x="24" y="68.5" width="414" height="5.5" rx="2.75" fill="#161b22"/>
+      <rect x="24" y="68.5" width="327.3" height="5.5" rx="2.75" fill="#3b82f6"/>
+    </g>
+<g data-lang="JavaScript" data-sweep="0.897598">
+      <circle cx="29" cy="85" r="3.8" fill="#facc15"/>
+      <text x="40" y="89" fill="#e6edf3" font-size="12.8" font-weight="600">JavaScript</text>
+      <text x="438" y="89" fill="#8b949e" font-size="12.2" font-weight="600" text-anchor="end">14.3%</text>
+      <rect x="24" y="95.5" width="414" height="5.5" rx="2.75" fill="#161b22"/>
+      <rect x="24" y="95.5" width="59.1" height="5.5" rx="2.75" fill="#facc15"/>
+    </g>
+<g data-lang="Rust" data-sweep="0.232137">
+      <circle cx="29" cy="112" r="3.8" fill="#fb923c"/>
+      <text x="40" y="116" fill="#e6edf3" font-size="12.8" font-weight="600">Rust</text>
+      <text x="438" y="116" fill="#8b949e" font-size="12.2" font-weight="600" text-anchor="end">3.7%</text>
+      <rect x="24" y="122.5" width="414" height="5.5" rx="2.75" fill="#161b22"/>
+      <rect x="24" y="122.5" width="15.3" height="5.5" rx="2.75" fill="#fb923c"/>
+    </g>
+<g data-lang="Go" data-sweep="0.108331">
+      <circle cx="29" cy="139" r="3.8" fill="#22d3ee"/>
+      <text x="40" y="143" fill="#e6edf3" font-size="12.8" font-weight="600">Go</text>
+      <text x="438" y="143" fill="#8b949e" font-size="12.2" font-weight="600" text-anchor="end">1.7%</text>
+      <rect x="24" y="149.5" width="414" height="5.5" rx="2.75" fill="#161b22"/>
+      <rect x="24" y="149.5" width="7.1" height="5.5" rx="2.75" fill="#22d3ee"/>
+    </g>
+<g data-lang="Python" data-sweep="0.077379">
+      <circle cx="29" cy="166" r="3.8" fill="#34d399"/>
+      <text x="40" y="170" fill="#e6edf3" font-size="12.8" font-weight="600">Python</text>
+      <text x="438" y="170" fill="#8b949e" font-size="12.2" font-weight="600" text-anchor="end">1.2%</text>
+      <rect x="24" y="176.5" width="414" height="5.5" rx="2.75" fill="#161b22"/>
+      <rect x="24" y="176.5" width="5.1" height="5.5" rx="2.75" fill="#34d399"/>
+    </g>
+<path d="M466 56V178" stroke="#21262d"/>
+<g transform="translate(572,119)">
+  <g class="arc"><path d="M0,-58A58,58,0,1,1,-56.1193,-14.6499L-35.8003,-9.3457A37,37,0,1,0,0,-37Z" fill="#3b82f6" stroke="#0d1117" stroke-width="2.2"/></g><g class="arc"><path d="M-56.1193,-14.6499A58,58,0,0,1,-23.536,-53.01L-15.0144,-33.8167A37,37,0,0,0,-35.8003,-9.3457Z" fill="#facc15" stroke="#0d1117" stroke-width="2.2"/></g><g class="arc"><path d="M-23.536,-53.01A58,58,0,0,1,-10.7094,-57.0027L-6.8318,-36.3638A37,37,0,0,0,-15.0144,-33.8167Z" fill="#fb923c" stroke="#0d1117" stroke-width="2.2"/></g><g class="arc"><path d="M-10.7094,-57.0027A58,58,0,0,1,-4.4835,-57.8264L-2.8602,-36.8893A37,37,0,0,0,-6.8318,-36.3638Z" fill="#22d3ee" stroke="#0d1117" stroke-width="2.2"/></g><g class="arc"><path d="M-4.4835,-57.8264A58,58,0,0,1,0,-58L0,-37A37,37,0,0,0,-2.8602,-36.8893Z" fill="#34d399" stroke="#0d1117" stroke-width="2.2"/></g>
+  <text y="2" fill="#e6edf3" font-size="18.5" font-weight="700" text-anchor="middle">79.1%</text>
+  <text y="18" class="mono" fill="#8b949e" font-size="10" font-weight="600" text-anchor="middle">TypeScript</text>
+</g>
+</svg>
