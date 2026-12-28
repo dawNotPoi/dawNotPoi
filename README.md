@@ -24,7 +24,9 @@
 
 Full-stack knowledge workspace combining hierarchical rich-text notes, chunked & resumable file storage, and real-time meetings over Socket.IO and WebRTC. Ships a permission-scoped MCP server (`stdio` and Streamable HTTP via `/mcp-api`) so coding agents can search all notes while writing or editing only agent-created drafts in a private inbox.
 
-[Live ↗](https://nubbi.dawnpoi.site/) &nbsp;·&nbsp; [Local setup](https://github.com/dawNotPoi/Nubbi#local-development) &nbsp;·&nbsp; [MCP docs](https://github.com/dawNotPoi/Nubbi/blob/master/mcp/README.md) &nbsp;·&nbsp; <sub>React · TypeScript · Node.js · MongoDB · Socket.IO · Docker</sub>
+[Live ↗](https://nubbi.dawnpoi.site/) &nbsp;·&nbsp; [Local setup](https://github.com/dawNotPoi/Nubbi#local-development) &nbsp;·&nbsp; [MCP docs](https://github.com/dawNotPoi/Nubbi/blob/master/mcp/README.md)
+
+<sub>React · TypeScript · Node.js · MongoDB · Socket.IO · Docker</sub>
 
 ### [PeekPal](https://github.com/dawNotPoi/PeekPal)
 
